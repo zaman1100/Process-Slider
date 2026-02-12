@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Process Slider</title>
+
+  <!-- Owl Carousel CSS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css" />
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css">
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      padding: 20px 40px;
+      position: relative;
+    }
+    .owl-carousel .owl-stage-outer {
+    padding-top: 100px !important;
+}
+    /* ---------------------- HEADING ---------------------- */
+    .process-heading {
+      width: fit-content;
+      background: #0081A7;
+      padding: 14px 38px;
+      margin: 0 auto 70px auto;
+      border-radius: 6px;
+      color: #fff;
+      font-size: 48px;
+      font-weight: 700;
+      text-align: center;
+    }
+
+    .process-wrapper {
+      position: relative;
+      width: 100%;
+    }
+
+    /* ---------------------- TOP RIGHT NAV ---------------------- */
+    .right-nav {
+      position: absolute;
+      top: -80px;
+      right: 0;
+      display: flex;
+      gap: 18px;
+      z-index: 50;
+    }
+
+    .right-nav button {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      background: #0081a7;
+      border: 3px solid #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 28px;
+      color: #ffffff;
+      cursor: pointer;
+      transition: 0.3s ease;
+    }
+
+    .right-nav button:hover {
+      background: #005f7a;
+      transform: scale(1.1);
+    }
+
+ 
+    /* STRONG HOVER (B) — Modern, dark, lifted */
+   
+
+    /* ICON */
+    .icon {
+      width: 56px;
+      height: 56px;
+      background: #e0f6ff;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 26px;
+      color: #005f73;
+      margin-bottom: 12px;
+      position: relative;
+      z-index: 10;
+      transition: 0.35s ease;
+    }
+
+    .process-box:hover .icon {
+      background: #c2edff;
+      transform: scale(1.08);
+    }
+
+    /* STEP NUMBER */
+    .step-num {
+      position: absolute;
+      top: 20px;
+      right: 26px;
+      font-size: 110px;
+      font-weight: 700;
+      color: rgba(0, 130, 170, 0.10);
+      pointer-events: none;
+      user-select: none;
+    }
+
+    .title {
+      font-size: 22px;
+      font-weight: 700;
+      margin-bottom: 10px;
+      color: #024b5f;
+      z-index: 10;
+      position: relative;
+    }
+
+/* FIXED HEIGHT DEFAULT */
+/* BASE CARD */
+.process-box {
+  position: relative;
+  background: #ffffff;
+  padding: 28px 28px 20px 28px;
+  border-radius: 26px;
+  transition: 0.35s ease;
+  cursor: pointer;
+  border: 1px solid #e6e6e6;
+  height: 260px;               /* FIXED HEIGHT BASE */
+  display: flex;
+  flex-direction: column;
+  overflow: visible;           /* IMPORTANT */
+}
+
+/* HOVER EFFECT — move card UP only */
+.process-box:hover {
+  transform: translateY(-36px) scale(1.05);
+  background: #dff4ff !important;
+  border-color: transparent;
+  
+  z-index: 50;
+  height: auto;                /* grow upward */
+}
+
+/* WRAP TEXT */
+.text {
+  margin-top: 10px;
+  overflow: hidden;
+  max-height: 128px;           /* exactly ~6 lines */
+  transition: max-height 0.35s ease;
+}
+
+/* ON HOVER — text expands UPWARDS, NOT DOWNWARDS */
+.process-box:hover .text {
+  max-height: 1000px;          /* full text */
+}
+
+
+
+
+
+
+
+    /* Hide owl nav */
+    .owl-nav {
+      display: none !important;
+    }
+  </style>
+</head>
+<body>
+
+<div class="process-heading">Process</div>
+
+<div class="process-wrapper">
+
+  <!-- CUSTOM NAV -->
+  <div class="right-nav">
+    <button id="prev"><i class="ri-arrow-left-line"></i></button>
+    <button id="next"><i class="ri-arrow-right-line"></i></button>
+  </div>
+
+  <div class="owl-carousel process-slider">
+
+    <div class="item">
+      <div class="process-box">
+        <div class="icon"><i class="ri-checkbox-circle-line"></i></div>
+        <div class="step-num">1</div>
+        <div class="title">Verification</div>
+        <div class="text">Lorem ipsum dummy text explaining coding phase of workflow.Lorem ipsum dummy text explaining coding phase of workflow.Lorem ipsum dummy text explaining coding phase of workflow.Lorem ipsum dummy text explaining coding phase of workflow.Lorem ipsum dummy text explaining coding phase of workflow.Lorem </div>
+      </div>
+    </div>
+
+    <div class="item">
+      <div class="process-box">
+        <div class="icon"><i class="ri-file-list-3-line"></i></div>
+        <div class="step-num">2</div>
+        <div class="title">Transcription</div>
+        <div class="text">Lorem ipsum dummy text explaining coding phase of workflow.Lorem ipsum dummy text explaining coding phase of workflow.Lorem ipsum dummy text explaining coding phase of workflow.Lorem ipsum dummy text explaining coding phase of workflow.Lorem ipsum dummy text explaining coding phase of workflow.Lorem </div>
+      </div>
+    </div>
+
+    <div class="item">
+      <div class="process-box">
+        <div class="icon"><i class="ri-code-s-slash-line"></i></div>
+        <div class="step-num">3</div>
+        <div class="title">Coding</div>
+        <div class="text">Lorem ipsum dummy text explaining coding phase of workflow.Lorem ipsum dummy text explaining coding phase of workflow.Lorem ipsum dummy text explaining coding phase of workflow.Lorem ipsum dummy text explaining coding phase of workflow.Lorem ipsum dummy text explaining coding phase of workflow.Lorem </div>
+      </div>
+    </div>
+
+    <div class="item">
+      <div class="process-box">
+        <div class="icon"><i class="ri-play-circle-line"></i></div>
+        <div class="step-num">4</div>
+        <div class="title">Submission</div>
+        <div class="text">Lorem ipsum dummy text explaining coding phase of workflow.Lorem ipsum dummy text explaining coding phase of workflow.Lorem ipsum dummy text explaining coding phase of workflow.Lorem ipsum dummy text explaining coding phase of workflow.Lorem ipsum dummy text explaining coding phase of workflow.Lorem </div>
+      </div>
+    </div>
+
+    <div class="item">
+      <div class="process-box">
+        <div class="icon"><i class="ri-eye-line"></i></div>
+        <div class="step-num">5</div>
+        <div class="title">Review</div>
+        <div class="text">Lorem ipsum dummy text explaining coding phase of workflow.Lorem ipsum dummy text explaining coding phase of workflow.Lorem ipsum dummy text explaining coding phase of workflow.Lorem ipsum dummy text explaining coding phase of workflow.Lorem ipsum dummy text explaining coding phase of workflow.Lorem </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- scripts -->
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+
+<script>
+  $(document).ready(function(){
+    var owl = $('.process-slider');
+
+    owl.owlCarousel({
+      loop: true,
+      margin: 22,
+      nav: false,
+      dots: false,
+      smartSpeed: 750,
+      responsive:{
+        0:{ items:1 },
+        600:{ items:2 },
+        900:{ items:3 },
+        1200:{ items:4 },
+        1500:{ items:5 }
+      }
+    });
+
+    $("#next").click(function(){ owl.trigger("next.owl.carousel"); });
+    $("#prev").click(function(){ owl.trigger("prev.owl.carousel"); });
+
+  });
+</script>
+
+</body>
+</html>
